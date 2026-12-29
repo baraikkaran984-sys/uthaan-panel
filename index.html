@@ -1,0 +1,13 @@
+<!doctype html><html lang="hi-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uthaan</title>
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--ink:#132a2a;--line:#cfdcd6;--accent:#0b6e69;--sun:#f2b705;color-scheme:light}
+:root[data-t=dark]{--bg:#0e1f20;--card:#163031;--ink:#e8f1ee;--line:#2b4b4a;--accent:#2fa69c;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:4px solid var(--sun)}h1{margin:0;margin-right:auto;font:700 1.5rem Georgia,serif}
+main{max-width:760px;margin:auto;padding:16px}section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:14px}
+h2{font-size:1.1rem;margin:0 0 8px}input,select,textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px;max-width:100%}
+form{display:grid;gap:8px}button{background:var(--accent);border-color:var(--accent);color:#fff;cursor:pointer}.row{border-top:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}#msg{color:#c0392b;font-weight:600}
+</style>
+<header><h1>Uthaan</h1><button id="theme">Theme</button><button id="out" hidden>Logout</button></header>
+<main><p id="msg" role="alert"></p><div id="app"></div></main>
+<script src="app.js"></script></html>
